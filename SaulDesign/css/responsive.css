@@ -1,0 +1,47 @@
+@media (min-width:320px) and (max-width:576px) {
+  .navbar-toggler {
+    color: white;
+    transition: none;
+  }
+  .navbar-nav {
+    gap: 3px;
+  }
+  nav {
+    padding: 12px !important;
+  }
+  #creative-part h1 {
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 47px;
+    color: #eeeeee;
+    margin-bottom: 23px;
+    margin-top: 21px;
+}
+#creative-part button {
+    font-size: 10px;
+    border-radius: 24px;
+    padding: 1px 5px;
+    margin-right: 2px;
+}
+.vector {
+  display: none;
+}
+img, svg {
+    width: 100%;
+}
+#about_part {
+  h2 {
+    margin-top: 74px;
+    padding-left: 1px;
+    font-size: 54px;
+}
+p {
+    font-size: 18px;
+    color: #eeeeee;
+    width: 334px;
+    height: 162px;
+    padding-left: 1px;
+}
+}
+
+}
